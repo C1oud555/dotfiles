@@ -111,9 +111,8 @@
   (org-crypt-use-before-save-magic))
 
 (map! :leader
-      (:prefix ("n" . "notes")
-       :desc "Personal TODOs" "t" #'my/org-agenda-personal-todos
-       :desc "Work TODOs"     "w" #'my/org-agenda-work-todos))
+      :desc "Personal TODOs" "n t" #'my/org-agenda-personal-todos
+      :desc "Work TODOs"     "n w" #'my/org-agenda-work-todos)
 
 (setq-hook! 'python-ts-mode-hook +format-with 'ruff)
 
