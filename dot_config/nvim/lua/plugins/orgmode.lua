@@ -56,9 +56,16 @@ return {
       {
         "<leader>nf",
         function()
-          require("org-roam").ui.select_node().open()
+          require("org-roam").api.find_node()
         end,
         desc = "Find note",
+      },
+      {
+        "<leader>ni",
+        function()
+          require("org-roam").api.insert_node()
+        end,
+        desc = "Insert node",
       },
     },
     config = function(_, opts)
